@@ -18,7 +18,7 @@ One principle runs through all of them: **people give to people and to a clear m
 
 This is the engine. Done well, personal support-raising funds the majority of most trips before a single event happens.
 
-1.  **The support letter.** Each team member writes 50-150 people: family, friends, coworkers, neighbors, former small-group members. Tell your story, explain the trip, name the goal, and make the ask plainly.
+1.  **The support letter.** Each team member writes 50-150 people: family, friends, coworkers, neighbors, former small-group members. Tell your story, explain the trip, name the goal, and make the ask plainly. The [support letter guide](https://missiontripplanning.com/mission-trip-support-letter) has a sample with every part explained.
 2.  **The personal text + donation link.** The letter gets the context; a short personal text with a one-tap giving link gets the gift. Send it to your warmest contacts first.
 3.  **Face-to-face asks.** The highest-converting method of all. Ask your ten closest supporters in person or on a call. Most people are bad at this until someone coaches them, so coach them.
 4.  **The follow-up.** Most gifts come after the second contact, not the first. Build a one-week follow-up into every ask. "Did you get a chance to think about it?" is not pushy; it is normal.
@@ -70,6 +70,44 @@ Digital tools multiply every other method on this list. They make giving instant
 28.  **Employer matching gifts.** Many companies match charitable donations, remind supporters to check.
 29.  **QR codes everywhere.** On the bulletin, the t-shirts, the dinner table tents, point them all at the donation page.
 30.  **Recurring monthly support.** For longer trips, $25/month from 20 people funds a serious chunk painlessly.
+
+## How to Raise Money for a Mission Trip by Yourself
+
+Most of the ideas above assume a team and a church calendar. If you are raising your own share, or going with an organization away from your home church, these are the individual fundraising ideas worth your time, in order:
+
+-   **Write the letter first.** Nothing an individual can do raises more than 50 to 100 personal letters with a follow-up call. The [support letter guide](https://missiontripplanning.com/mission-trip-support-letter) has a sample and a template.
+-   **Ask ten people in person.** Parents, grandparents, a mentor, your small group leader. A conversation raises more than any message.
+-   **Ask your church, even if the trip is not theirs.** Many churches support members who serve with other organizations. Ask whether gifts can go through the church and whether there is a missions fund to apply to.
+-   **Give something up and say so.** Putting in your own money first, from savings, extra shifts, or something you sold, is what makes the rest of your asks believable.
+-   **Offer your work.** Babysitting, yard work, tutoring, photography, pet sitting. Tell people the earnings go to the trip. Many will pay more than you ask.
+-   **Ask for the trip in place of gifts.** A birthday, graduation, or Christmas that falls before the trip is a natural moment for family to give toward it.
+
+Skip anything that needs a crowd to work. A car wash run by one person is a long Saturday for very little.
+
+## How to Raise Money for a Mission Trip Fast
+
+If the deadline is weeks away, not months, drop the events and do only what turns into gifts quickly. A two-week plan:
+
+-   **Day 1:** tell your trip leader exactly how much you are short. Churches can sometimes help with a matching gift or a scholarship, but only if they know in time.
+-   **Days 1 to 2:** list your 30 warmest contacts and call or text each one personally with your number, your date, and the giving link. Do not start with a post to everyone.
+-   **Days 3 to 5:** send the letter or email to the rest of your list. Say the deadline plainly. A near date is a reason to act, so do not hide it.
+-   **Day 7:** follow up with everyone who has not answered. This is where most of the gifts come from.
+-   **Days 8 to 14:** share one short update with your progress, such as "$1,150 of $1,800 with nine days to go," and thank givers by name with their permission. People like to help finish something.
+
+What makes it fast is a short list of people who know you, a clear number, a real date, and a way to give that takes one tap. Speed comes from asking directly, not from finding a cleverer fundraiser.
+
+## Companies and Organizations That Donate to Mission Trips
+
+People often search for a list of companies or organizations that will pay for a mission trip. The honest answer is that very few give money to an individual's trip, and lists that promise otherwise are mostly out of date. There are real sources of outside help, though, and they are worth an afternoon:
+
+-   **Employer matching gifts.** Many employers match what their staff give to charity. Policies differ on gifts to churches and religious work, so ask your supporters to check with their own employer. A matched gift doubles without anyone giving more.
+-   **Local businesses.** A dentist, a contractor, a restaurant owner who knows your family. Local owners give to people they know, and often give supplies or services when they cannot give money. Ask in person and bring your letter.
+-   **Your church's missions fund and your denomination.** Many churches set aside money for members who serve, and some denominations and regional associations offer mission scholarships. Your pastor or missions leader will know.
+-   **The organization you are going with.** Sending agencies sometimes have scholarships or reduced costs for students, first-time travelers, or people with needed skills such as medical training. Ask before you assume the price is fixed.
+-   **Supply ministries.** Medical and relief teams can often get medicines and supplies at reduced cost through ministries set up to equip short-term teams. That lowers the trip budget, which is as good as money raised.
+-   **Civic and community groups.** Local service clubs sometimes support a specific project, such as a well, a clinic, or school supplies, more readily than travel costs. Ask about the project, not your plane ticket.
+
+Be wary of any site offering "free money for mission trips." Grants from foundations go to organizations, not to travelers, and almost every trip is funded the same way: by people who know the person going.
 
 ## Be Honest About What Does Not Work
 
@@ -125,7 +163,7 @@ Yes. You are inviting people to participate in ministry, not begging. Frame the 
 
 ### How do I write a fundraising letter for a mission trip?
 
-Keep it to one page. Say where you are going and when, what the team will do and who it serves, why you are going, the amount you need and the date you need it by, and exactly how to give. Ask for prayer as well as money, and add a handwritten line to people you know well. The [support letter guide](https://go.mkdscpls.com/blog/mission-trip-support-letter) has full templates.
+Keep it to one page. Say where you are going and when, what the team will do and who it serves, why you are going, the amount you need and the date you need it by, and exactly how to give. Ask for prayer as well as money, and add a handwritten line to people you know well. The [support letter guide](https://missiontripplanning.com/mission-trip-support-letter) has a full sample and a template.
 
 ### Should I use GoFundMe for a mission trip?
 
@@ -146,6 +184,12 @@ Keep planning with these companion guides.
 The full step-by-step guide, from vision and team to logistics and debrief.
 
 ](https://missiontripplanning.com/how-to-plan-a-mission-trip)[
+
+### Mission Trip Support Letter
+
+A sample letter with every part explained, plus a fill-in template.
+
+](https://missiontripplanning.com/mission-trip-support-letter)[
 
 ### Mission Trip Budget Guide
 
