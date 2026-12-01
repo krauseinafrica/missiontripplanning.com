@@ -81,6 +81,14 @@
         "priceCurrency": "USD",
         "availability": "https://schema.org/InStock",
         "url": "https://go.mkdscpls.com/get-started"
+      },
+      {
+        "@type": "Offer",
+        "name": "Network",
+        "price": "39",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://go.mkdscpls.com/get-started"
       }
     ]
   }
@@ -95,7 +103,7 @@
       {
         "@type": "Question",
         "name": "Are there platform fees on donations?",
-        "acceptedAnswer": { "@type": "Answer", "text": "No. GO charges zero platform fees on donations on every plan, Free, Starter, and Ministry. You only pay Stripe's standard processing: 2.9% + $0.30 for cards, or 0.8% capped at $5 for ACH bank transfers. Donors can choose to cover the fee so your team receives the full amount." }
+        "acceptedAnswer": { "@type": "Answer", "text": "No. GO charges zero platform fees on donations on every plan: Free, Starter, Ministry and Network. The only deduction is Stripe's processing fee, which comes from your organization's own agreement with Stripe: usually between 2.2% and 2.9% plus $0.30 for cards, or 0.8% capped at $5 for ACH bank transfers. Donors can choose to cover the fee so your team receives the full amount." }
       },
       {
         "@type": "Question",
@@ -153,6 +161,35 @@
       background: var(--sc-brand); border-radius: 8px;
       display: flex; align-items: center; justify-content: center;
       color: #fff; font-weight: 800; font-size: 0.8rem; letter-spacing: 0.02em;
+    }
+  
+    /* Network: a plan for a different kind of organization, so it sits apart from the three church plans. */
+    #network, #network-plan { scroll-margin-top: 84px; }
+    .net-band { max-width: 1000px; margin: 28px auto 0; background: #fff; border: 2px solid #C4451A; border-radius: var(--radius-lg); padding: 28px 32px; display: grid; grid-template-columns: 1.3fr 1fr; gap: 28px; align-items: center; text-align: left; }
+    .net-tag { display: inline-block; background: #C4451A; color: #fff; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; padding: 4px 12px; border-radius: 12px; margin-bottom: 12px; }
+    .net-band h2 { font-size: 1.35rem; margin: 0 0 8px; }
+    .net-band p { color: var(--text-secondary); line-height: 1.6; margin: 0 0 10px; }
+    .net-band ul { margin: 0; padding-left: 20px; color: var(--text-secondary); line-height: 1.8; }
+    .net-price { font-size: 2rem; font-weight: 800; color: var(--text-primary); }
+    .net-price span { font-size: 1rem; font-weight: 600; color: var(--text-muted); }
+    .net-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+    .net-actions a { display: inline-block; padding: 11px 20px; border-radius: var(--radius); font-weight: 700; font-size: 0.95rem; border: 2px solid var(--go-green); }
+    .net-actions a.primary { background: var(--go-green); color: #fff; }
+    .net-vs { max-width: 900px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+    .net-vs > div { border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 24px; background: #fff; }
+    .net-vs > div.is-net { border: 2px solid #C4451A; }
+    .net-vs h3 { font-size: 1.15rem; margin: 0 0 6px; }
+    .net-vs .net-for { font-weight: 700; color: var(--text-primary); margin: 0 0 12px; }
+    .net-vs ul { margin: 0; padding-left: 20px; color: var(--text-secondary); line-height: 1.8; }
+    .net-table { width: 100%; max-width: 900px; margin: 28px auto 0; border-collapse: collapse; background: #fff; font-size: 0.95rem; }
+    .net-table th, .net-table td { border: 1px solid var(--border); padding: 12px 14px; text-align: left; vertical-align: top; line-height: 1.5; }
+    .net-table thead th { background: var(--go-green-light); }
+    .net-table tbody th { font-weight: 700; width: 26%; }
+    @media (max-width: 800px) {
+      .net-band { grid-template-columns: 1fr; padding: 24px 20px; }
+      .net-vs { grid-template-columns: 1fr; }
+      .net-table { font-size: 0.88rem; }
+      .net-table th, .net-table td { padding: 9px 8px; }
     }
   </style>
 </head>
@@ -269,6 +306,29 @@
 
       </div>
 
+      <!-- Network: for organizations, not a fourth church plan -->
+      <div class="net-band" id="network-plan">
+        <div>
+          <span class="net-tag">For organizations serving several churches</span>
+          <h2>Network</h2>
+          <p>You organize the trips. People from other churches go on them. Gifts for each trip come to your organization, so you manage the money for every traveler, whichever church they come from.</p>
+          <ul>
+            <li>Everything in Ministry</li>
+            <li>A list of up to 5 churches you run trips for</li>
+            <li>Every application asks which church the person comes from</li>
+            <li>See and export applicants by church</li>
+          </ul>
+        </div>
+        <div>
+          <div class="net-price">$39<span>/mo</span></div>
+          <div class="pricing-period">or $390/year (save 17%). The same price as Ministry.</div>
+          <div class="net-actions">
+            <a href="#network">Ministry or Network? See the difference</a>
+            <a class="primary" href="https://go.mkdscpls.com/get-started?utm_source=missiontripplanning&amp;utm_medium=referral&amp;utm_campaign=go_landing&amp;utm_content=pricing_network">Start with Network</a>
+          </div>
+        </div>
+      </div>
+
       <div class="every-plan">
         <h2>Every plan includes</h2>
         <ul>
@@ -317,6 +377,57 @@
   </section>
 
   <!-- Which Plan Is Right for You -->
+  <!-- Ministry or Network -->
+  <section class="section section-alt" id="network">
+    <div class="container">
+      <div class="section-header">
+        <h2>Ministry or Network?</h2>
+        <p>They cost the same. They are for two different kinds of organization.</p>
+      </div>
+
+      <div class="net-vs">
+        <div>
+          <h3>Ministry</h3>
+          <p class="net-for">A church sending its own people.</p>
+          <ul>
+            <li>Everyone on your trips belongs to your church</li>
+            <li>You never need to ask which church a traveler comes from</li>
+            <li>Your church holds the money for its own trips</li>
+          </ul>
+        </div>
+        <div class="is-net">
+          <h3>Network</h3>
+          <p class="net-for">An organization taking several churches on its trips.</p>
+          <ul>
+            <li>You organize the trip and other churches send people on it</li>
+            <li>You hold the money: gifts for the trip come to your organization, not to each church</li>
+            <li>You need to tell each pastor who from their church applied and who is going</li>
+            <li>You can take applications only from the churches you work with</li>
+          </ul>
+        </div>
+      </div>
+
+      <table class="net-table">
+        <thead>
+          <tr><th scope="col"></th><th scope="col">Ministry</th><th scope="col">Network</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">Who it is for</th><td>One church and its own teams</td><td>A ministry or organization that takes several churches on its trips</td></tr>
+          <tr><th scope="row">Whose people go</th><td>Your church's</td><td>People from the churches on your list</td></tr>
+          <tr><th scope="row">Who holds the money</th><td>Your church</td><td>Your organization, for every church's travelers</td></tr>
+          <tr><th scope="row">Churches you can list</th><td>None needed</td><td>Up to 5</td></tr>
+          <tr><th scope="row">Trip application</th><td>Asks about the person</td><td>Also asks which church they come from</td></tr>
+          <tr><th scope="row">Leader's list</th><td>Your team</td><td>Your team, with each person's church beside their name</td></tr>
+          <tr><th scope="row">Applicants by church</th><td>Not needed</td><td>A list you can export</td></tr>
+          <tr><th scope="row">Trips, templates, reading plans, budget, online gifts</th><td>Included</td><td>Included</td></tr>
+          <tr><th scope="row">Price</th><td>$39/month or $390/year</td><td>$39/month or $390/year</td></tr>
+        </tbody>
+      </table>
+
+      <p style="max-width: 900px; margin: 24px auto 0; color: var(--text-secondary); line-height: 1.7;"><strong>Can we change later?</strong> Yes. An organization on Ministry can move to Network, or back, from Settings in GO. Nothing about its trips changes.</p>
+    </div>
+  </section>
+
   <section class="section">
     <div class="container">
       <div class="section-header">
@@ -350,6 +461,15 @@
             <li>You want every team reading plan, a photo gallery and leader-only tasks</li>
             <li>You want priority support with a 24-hour response time</li>
           </ul>
+        </div>
+        <div class="feature-card">
+          <h3>Network is right for you if...</h3>
+          <ul style="color: var(--text-secondary); line-height: 1.8; padding-left: 20px; margin-top: 12px;">
+            <li>Your organization runs trips that people from several churches go on</li>
+            <li>Your organization manages the money for those trips</li>
+            <li>You need to know which church each traveler comes from</li>
+          </ul>
+          <p style="margin-top: 12px;"><a href="#network">Ministry or Network? See the difference</a></p>
         </div>
       </div>
 
@@ -396,7 +516,7 @@
       <div style="max-width: 750px; margin: 0 auto;">
         <div style="border-bottom: 1px solid var(--border); padding: 20px 0;">
           <h3 style="font-size: 1.05rem; margin-bottom: 8px;">Are there platform fees on donations?</h3>
-          <p style="color: var(--text-secondary); line-height: 1.7; font-size: 0.95rem;">No. GO charges zero platform fees on donations on every plan, Free, Starter, and Ministry. You only pay Stripe's standard processing: 2.9% + $0.30 for cards, or 0.8% capped at $5 for ACH bank transfers. Donors can choose to cover the fee so your team receives the full amount.</p>
+          <p style="color: var(--text-secondary); line-height: 1.7; font-size: 0.95rem;">No. GO charges zero platform fees on donations on every plan: Free, Starter, Ministry and Network. The only deduction is Stripe's processing fee, which comes from your organization's own agreement with Stripe: usually between 2.2% and 2.9% plus $0.30 for cards, or 0.8% capped at $5 for ACH bank transfers. Donors can choose to cover the fee so your team receives the full amount.</p>
         </div>
         <div style="border-bottom: 1px solid var(--border); padding: 20px 0;">
           <h3 style="font-size: 1.05rem; margin-bottom: 8px;">Is there a free trial?</h3>

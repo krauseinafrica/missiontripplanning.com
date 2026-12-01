@@ -71,6 +71,19 @@ or $390/year (save 17%)
 
 [Start with Ministry](https://go.mkdscpls.com/get-started?utm_source=missiontripplanning&utm_medium=referral&utm_campaign=go_landing&utm_content=pricing_ministry)
 
+## Network
+
+For organizations serving several churches. $39/month or $390/year, the same price as Ministry.
+
+You organize the trips. People from other churches go on them. Gifts for each trip come to your organization, so you manage the money for every traveler, whichever church they come from.
+
+-   Everything in Ministry
+-   A list of up to 5 churches you run trips for
+-   Every application asks which church the person comes from
+-   See and export applicants by church
+
+[Start with Network](https://go.mkdscpls.com/get-started?utm_source=missiontripplanning&utm_medium=referral&utm_campaign=go_landing&utm_content=pricing_network)
+
 ## Every plan includes
 
 -   Applications, invite links and your team roster
@@ -100,6 +113,28 @@ On the Free plan you can create up to **5 active trips**, take applications, ass
 
 What the Free plan _doesn't_ include: online donation processing. If your gifts come in as checks and cash, the Free plan is enough. When you want donors to give online by card or bank transfer, move up to Starter.
 
+## Ministry or Network?
+
+They cost the same. They are for two different kinds of organization.
+
+**Ministry: a church sending its own people.** Everyone on your trips belongs to your church, you never need to ask which church a traveler comes from, and your church holds the money for its own trips.
+
+**Network: an organization taking several churches on its trips.** You organize the trip and other churches send people on it. You hold the money: gifts for the trip come to your organization, not to each church. You need to tell each pastor who from their church applied and who is going, and you can take applications only from the churches you work with.
+
+| | Ministry | Network |
+|---|---|---|
+| Who it is for | One church and its own teams | A ministry or organization that takes several churches on its trips |
+| Whose people go | Your church's | People from the churches on your list |
+| Who holds the money | Your church | Your organization, for every church's travelers |
+| Churches you can list | None needed | Up to 5 |
+| Trip application | Asks about the person | Also asks which church they come from |
+| Leader's list | Your team | Your team, with each person's church beside their name |
+| Applicants by church | Not needed | A list you can export |
+| Trips, templates, reading plans, budget, online gifts | Included | Included |
+| Price | $39/month or $390/year | $39/month or $390/year |
+
+**Can we change later?** Yes. An organization on Ministry can move to Network, or back, from Settings in GO. Nothing about its trips changes.
+
 ## Which Plan Is Right for You?
 
 A quick self-check to help you choose.
@@ -128,6 +163,12 @@ A quick self-check to help you choose.
 
 [See the full feature breakdown →](https://missiontripplanning.com/features)
 
+### Network is right for you if...
+
+-   Your organization runs trips that people from several churches go on
+-   Your organization manages the money for those trips
+-   You need to know which church each traveler comes from
+
 ## How We Keep It Free
 
 Transparency on where the money comes from and where it doesn't.
@@ -142,7 +183,7 @@ Transparency on where the money comes from and where it doesn't.
 
 ### Are there platform fees on donations?
 
-No. GO charges zero platform fees on donations on every plan, Free, Starter, and Ministry. You only pay Stripe's standard processing: 2.9% + $0.30 for cards, or 0.8% capped at $5 for ACH bank transfers. Donors can choose to cover the fee so your team receives the full amount.
+No. GO charges zero platform fees on donations on every plan: Free, Starter, Ministry and Network. The only deduction is Stripe's processing fee, which comes from your organization's own agreement with Stripe: usually between 2.2% and 2.9% plus $0.30 for cards, or 0.8% capped at $5 for ACH bank transfers. Donors can choose to cover the fee so your team receives the full amount.
 
 ### Is there a free trial?
 

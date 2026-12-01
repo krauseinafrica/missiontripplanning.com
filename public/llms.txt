@@ -29,7 +29,8 @@ trip, not while shopping for software.
 ## Choosing software, if you need it
 - [How to choose mission trip software](https://missiontripplanning.com/compare): Six questions to ask before your church picks a tool (gifts and fees, forms and minors, team connection, cost, phones, getting your data out), with where GO stands and what it does not do.
 - [Features](https://missiontripplanning.com/features): Trip management, fundraising, donor tracking, applications, e-signatures.
-- [Pricing](https://missiontripplanning.com/pricing): Free for up to 5 trips and offline giving. No platform fee at any tier.
+- [Pricing](https://missiontripplanning.com/pricing): Free for up to 5 active trips and offline giving; Starter $9 a month adds online gifts; Ministry $39 a month is for a church sending its own people, with unlimited trips. Network, also $39 a month, is for an organization that runs trips people from several churches go on and that manages the money for those trips: it adds a list of up to 5 churches, asks every applicant which church they come from, and lists applicants by church. No platform fee at any tier.
+- [Ministry or Network?](https://missiontripplanning.com/pricing#network): The difference between the two $39 plans, side by side.
 - [Home](https://missiontripplanning.com/): What GO does for a church trip (applications, team roster, gifts, online waivers, tasks and reminders), what it does not do, and pricing.
 
 ## Get started
