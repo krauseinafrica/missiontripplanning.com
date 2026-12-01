@@ -19,7 +19,7 @@ Below is a full breakdown of every feature. If you want a faster overview first,
 
 When a donor gives to your trip, the software splits it across your team with zero rounding loss. Remainder pennies are distributed fairly. Every dollar is accounted for.
 
--   Credit/debit cards (2.9% + $0.30)
+-   Credit/debit cards (usually between 2.2% and 2.9%, plus $0.30)
 -   ACH bank transfers (0.8%, capped at $5)
 -   Digital wallets via Stripe Link
 -   Donors choose to cover processing fees
