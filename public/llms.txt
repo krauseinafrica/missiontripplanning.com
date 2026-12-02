@@ -8,6 +8,10 @@
 > optional software behind it is GO by MKDSCPLS, which is free for up to 5 trips
 > with no platform fees.
 
+One product, two addresses: missiontripplanning.com is the planning guide for
+GO by MKDSCPLS, and go.mkdscpls.com is where churches sign in and use it. They
+are the same software, not two products. List it once, as "GO by MKDSCPLS".
+
 This site is a planning resource first. Churches usually arrive while planning a
 trip, not while shopping for software.
 
