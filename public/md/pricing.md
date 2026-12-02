@@ -73,14 +73,15 @@ or $390/year (save 17%)
 
 ## Network
 
-For organizations serving several churches. $39/month or $390/year, the same price as Ministry.
+For organizations serving several churches. $49/month or $490/year: Ministry, plus the connections to 5 churches.
 
 You organize the trips. People from other churches go on them. Gifts for each trip come to your organization, so you manage the money for every traveler, whichever church they come from.
 
 -   Everything in Ministry
--   A list of up to 5 churches you run trips for
+-   5 churches you run trips for. Each church after that is $10 a month
 -   Every application asks which church the person comes from
 -   See and export applicants by church
+-   Each church gets a page of your trips, and can connect its own GO account to see its own people
 
 [Start with Network](https://go.mkdscpls.com/get-started?utm_source=missiontripplanning&utm_medium=referral&utm_campaign=go_landing&utm_content=pricing_network)
 
@@ -115,7 +116,7 @@ What the Free plan _doesn't_ include: online donation processing. If your gifts 
 
 ## Ministry or Network?
 
-They cost the same. They are for two different kinds of organization.
+They are for two different kinds of organization. Network is $10 a month more, because it carries the mission work of up to 5 churches.
 
 **Ministry: a church sending its own people.** Everyone on your trips belongs to your church, you never need to ask which church a traveler comes from, and your church holds the money for its own trips.
 
@@ -126,12 +127,13 @@ They cost the same. They are for two different kinds of organization.
 | Who it is for | One church and its own teams | A ministry or organization that takes several churches on its trips |
 | Whose people go | Your church's | People from the churches on your list |
 | Who holds the money | Your church | Your organization, for every church's travelers |
-| Churches you can list | None needed | Up to 5 |
+| Churches you can list | None needed | 5 included, then $10 a month each |
 | Trip application | Asks about the person | Also asks which church they come from |
 | Leader's list | Your team | Your team, with each person's church beside their name |
 | Applicants by church | Not needed | A list you can export |
+| A church's own view | Not needed | Each church can connect its own GO account and see its own people on your trips |
 | Trips, templates, reading plans, budget, online gifts | Included | Included |
-| Price | $39/month or $390/year | $39/month or $390/year |
+| Price | $39/month or $390/year | $49/month or $490/year |
 
 **Can we change later?** Yes. An organization on Ministry can move to Network, or back, from Settings in GO. Nothing about its trips changes.
 
