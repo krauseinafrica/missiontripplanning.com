@@ -78,7 +78,7 @@ For organizations serving several churches. $49/month or $490/year: Ministry, pl
 You organize the trips. People from other churches go on them. Gifts for each trip come to your organization, so you manage the money for every traveler, whichever church they come from.
 
 -   Everything in Ministry
--   5 churches you run trips for. Each church after that is $10 a month
+-   5 churches you run trips for. Each church after that is $10 a month, or $100 a year on yearly billing
 -   Every application asks which church the person comes from
 -   See and export applicants by church
 -   Each church gets a page of your trips, and can connect its own GO account to see its own people
@@ -127,7 +127,7 @@ They are for two different kinds of organization. Network is $10 a month more, b
 | Who it is for | One church and its own teams | A ministry or organization that takes several churches on its trips |
 | Whose people go | Your church's | People from the churches on your list |
 | Who holds the money | Your church | Your organization, for every church's travelers |
-| Churches you can list | None needed | 5 included, then $10 a month each |
+| Churches you can list | None needed | 5 included, then $10 a month each, or $100 a year |
 | Trip application | Asks about the person | Also asks which church they come from |
 | Leader's list | Your team | Your team, with each person's church beside their name |
 | Applicants by church | Not needed | A list you can export |
@@ -206,6 +206,10 @@ No. Plans are limited by number of active trips and storage, not by church size 
 ### Do you offer nonprofit discounts?
 
 Pricing is already structured for churches and ministries. There is no separate nonprofit discount because the Free plan covers most small churches and the paid plans are priced below comparable church software. If you are a church plant or a ministry with financial hardship, reach out and we will work something out.
+
+### What if we add a church and later remove it?
+
+An added church place is $10 a month, or $100 a year on yearly billing, on the same bill as your plan. Removing a church does not change your bill: the place stays yours for another church. If you no longer need the place, remove it in Settings and the unused part is credited to your next bill.
 
 ### Is there a contract or commitment?
 
