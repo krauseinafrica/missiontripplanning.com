@@ -213,7 +213,7 @@ An added church place is $10 a month, or $100 a year on yearly billing, on the s
 
 ### Is there a contract or commitment?
 
-No contracts. Monthly plans can be cancelled anytime. Yearly plans are billed annually with a 17% discount and can also be cancelled, though refunds on annual plans are prorated.
+No contracts. Monthly plans can be cancelled anytime. Yearly plans are billed annually with a 17% discount and can also be cancelled; you keep your plan through the end of the year you paid for.
 
 Still have questions?
 
